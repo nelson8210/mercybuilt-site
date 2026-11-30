@@ -37,7 +37,7 @@
       var res;
       if (type === "hoodie-preorder") {
         res = await sb.from("mercy_built_preorders").insert({
-          product: "2 Corinthians 5:17 hoodie", full_name: val(fd, "name") || "", email: email,
+          product: "Romans 8:39 hoodie", full_name: val(fd, "name") || "", email: email,
           size: val(fd, "preferred_size"), color: val(fd, "preferred_color"), quantity: 1,
           source: ("homepage-popup | " + source).slice(0, 200)
         });
