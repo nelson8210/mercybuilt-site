@@ -8,7 +8,7 @@
 <meta property="og:title" content="Mercy Built | Hoodie - First Release">
 <meta property="og:description" content="The Romans 8:39 hoodie from the first Mercy Built release.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://mercybuilt.com/assets/mercy-built-hoodies-romans.jpg?v=sleeves">
+<meta property="og:image" content="https://mercybuilt.com/assets/mercy-built-hoodies-romans.jpg?v=nosleeve">
 <link rel="icon" href="../assets/mb-mark.jpg">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -126,12 +126,6 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
     <div class="grid" id="colorGrid"></div>
   </section>
 
-  <section id="sleeve">
-    <h2>The sleeve detail</h2>
-    <p class="hint">“Built by mercy, driven by purpose” runs up the forearm on all four colors.</p>
-    <img src="../assets/hoodie-sleeve-detail.jpg?v=2" alt="Design preview of small muted lettering following the fabric near the cuff of the black hoodie" width="1672" height="941" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px">
-  </section>
-
   <section id="hoodie-details" aria-labelledby="hoodie-details-title">
     <h2 id="hoodie-details-title">Hoodie Details</h2>
     <p class="hoodie-details-intro">A soft, airy fleece pullover for everyday wear.</p>
@@ -153,7 +147,7 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
 </main>
 <footer>Mercy Built &middot; Not self-made. Mercy built. &middot; <a href="../">mercybuilt.com</a></footer>
 
-<script src="config.js?v=romans-839-sleeves"></script>
+<script src="config.js?v=nosleeve"></script>
 <script>
 (function(){
   var C = window.MB_CONFIG, state = {color:null};
@@ -170,7 +164,7 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
   var stage=document.getElementById('stage'), grid=document.getElementById('colorGrid');
   function render(){
     var c = C.colors.find(function(x){return x.name===state.color});
-    if(!c && C.lineup){ stage.className='stage wide'; stage.innerHTML='<img src="'+C.lineup+'" alt="Mercy Built Romans 8:39 hoodie in black, olive, cream and blush pink, front and back">'+(C.price ? '<div class="price">'+C.price+'</div>' : ''); }
+    if(!c && C.lineup){ stage.className='stage wide'; stage.innerHTML='<img src="'+C.lineup+'" alt="Mercy Built Romans 8:39 hoodie in black, olive, cream and blush pink, back view">'+(C.price ? '<div class="price">'+C.price+'</div>' : ''); }
     else { c=c||C.colors[0]; stage.className='stage'; stage.innerHTML = visual(c) + '<div class="tag">'+c.name+'</div>' + (C.price ? '<div class="price">'+C.price+'</div>' : ''); }
     [].forEach.call(document.querySelectorAll('[data-color]'),function(b){b.setAttribute('aria-pressed', b.dataset.color===state.color)});
   }
