@@ -64,6 +64,8 @@ button.submit:disabled{opacity:.6;cursor:wait}
 .done p{color:#cfc9bd;line-height:1.55}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--line)}
+  .hoodie-panel{display:block;position:relative;width:100%;height:100%;overflow:hidden}
+  .stage .hoodie-panel img,.card .hoodie-panel img{position:absolute;top:-34%;width:436.363636%;height:auto;max-width:none}
 </style>
 <link rel="stylesheet" href="../assets/hoodie-films.css">
 </head>
@@ -147,7 +149,7 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
 </main>
 <footer>Mercy Built &middot; Not self-made. Mercy built. &middot; <a href="../">mercybuilt.com</a></footer>
 
-<script src="config.js?v=nosleeve"></script>
+<script src="config.js?v=film-lineup"></script>
 <script>
 (function(){
   var C = window.MB_CONFIG, state = {color:null};
@@ -160,7 +162,11 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
       '<path d="M44 172 L156 172" stroke="rgba(0,0,0,.25)" stroke-width="3"/>'+
       '</svg>';
   }
-  function visual(c){ return c.image ? '<img src="'+c.image+'" alt="Mercy Built hoodie in '+c.name+'" loading="lazy">' : hoodie(c.hex); }
+  function visual(c){
+    if (!C.lineup || c.panelX == null) return hoodie(c.hex);
+    // Show the same 352 x 587 region of each panel in both gallery sizes.
+    return '<span class="hoodie-panel"><img src="'+C.lineup+'" alt="Mercy Built hoodie in '+c.name+'" style="left:'+(-100*c.panelX/352)+'%"></span>';
+  }
   var stage=document.getElementById('stage'), grid=document.getElementById('colorGrid');
   function render(){
     var c = C.colors.find(function(x){return x.name===state.color});

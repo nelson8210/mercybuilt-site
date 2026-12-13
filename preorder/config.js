@@ -9,13 +9,13 @@
 // ============================================================
 window.MB_CONFIG = {
   colors: [
-    { name: "Black",      hex: "#131210", image: "../assets/hoodie-romans-black.jpg?v=nosleeve" },
-    { name: "Olive",      hex: "#4a4630", image: "../assets/hoodie-romans-olive.jpg?v=nosleeve" },
-    { name: "Cream",      hex: "#d8c6b5", image: "../assets/hoodie-romans-cream.jpg?v=nosleeve" },
-    { name: "Blush Pink", hex: "#ce9a8e", image: "../assets/hoodie-romans-blush-pink.jpg?v=nosleeve" }
+    { name: "Black",      hex: "#131210", panelX: 24 },
+    { name: "Olive",      hex: "#4a4630", panelX: 401 },
+    { name: "Cream",      hex: "#d8c6b5", panelX: 780 },
+    { name: "Blush Pink", hex: "#ce9a8e", panelX: 1158 }
   ],
   product: "Romans 8:39 hoodie",
-  lineup: "../assets/mercy-built-hoodies-romans.jpg?v=nosleeve",
+  lineup: "../assets/mercy-built-hoodies-romans-film.png",
   sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
   price: "",
   supabaseUrl: "https://wkftusmqasujgqgokpgw.supabase.co",
