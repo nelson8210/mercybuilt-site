@@ -12,10 +12,10 @@ window.MB_CONFIG = {
     { name: "Black",      hex: "#131210", panelX: 24 },
     { name: "Olive",      hex: "#4a4630", panelX: 401 },
     { name: "Cream",      hex: "#d8c6b5", panelX: 780 },
-    { name: "Blush Pink", hex: "#ce9a8e", panelX: 1158 }
+    { name: "Blush Pink", hex: "#efcbd3", panelX: 1158 }
   ],
   product: "Romans 8:39 hoodie",
-  lineup: "../assets/mercy-built-hoodies-romans-film.png",
+  lineup: "../assets/mercy-built-hoodies-romans-cream-ink-v2.png",
   sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
   price: "",
   supabaseUrl: "https://wkftusmqasujgqgokpgw.supabase.co",
