@@ -66,6 +66,10 @@ button.submit:disabled{opacity:.6;cursor:wait}
 footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--line)}
   .hoodie-panel{display:block;position:relative;width:100%;height:100%;overflow:hidden}
   .stage .hoodie-panel img,.card .hoodie-panel img{position:absolute;top:-34%;width:436.363636%;height:auto;max-width:none}
+
+.mb-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;align-items:center;text-transform:none;letter-spacing:.025em;font-size:.85rem}.mb-footer-links a{text-decoration:underline;text-underline-offset:3px}.mb-footer-giving{font-weight:600;color:#e6d5b6;line-height:1.5;font-size:.95rem;letter-spacing:normal;text-transform:none;margin:0}.mb-giving{color:#e6d5b6;font-size:1rem;line-height:1.55;font-weight:600}.mb-launch-note{color:#d1c7b8;font-size:.95rem;line-height:1.5}
+
+.release-price{display:flex;justify-content:center;align-items:baseline;gap:10px;margin:20px 0 0}.release-price strong{font-size:30px;color:var(--bone)}.release-price span{font-size:13px;color:#cfc9bd}.release-cta{margin:16px auto 0;max-width:400px}.release-cta button{display:block;width:100%;background:#282722;color:#d5cfc2;font:inherit;font-weight:700;border:1px solid #665c46;border-radius:12px;padding:15px;cursor:not-allowed;text-transform:uppercase;letter-spacing:.08em}.release-cta .fine{margin-top:9px;color:#b9b1a3}.fit-table{width:100%;border-collapse:collapse;table-layout:fixed;color:#ded8cd;font-size:14px;margin-top:16px}.fit-table caption{text-align:left;color:#cfc9bd;font-size:13px;margin-bottom:10px}.fit-table th,.fit-table td{border-bottom:1px solid var(--line);padding:10px 4px;text-align:center;vertical-align:middle}.fit-table th:first-child,.fit-table td:first-child{text-align:left;width:16%}.fit-table thead th{color:var(--bone);background:#1b1b1b;font-size:12px;line-height:1.25}.fit-table tbody th{color:var(--bone)}.fit-note{font-size:13px;color:#b9b1a3;line-height:1.55;margin-top:14px}.mb-pickup{border:1px solid #514936;background:#191814;padding:16px;border-radius:12px;margin:15px 0}.mb-pickup p{margin:0;color:#cfc9bd;line-height:1.55}.mb-pickup p+p{margin-top:8px}.mb-giving-box{border:1px solid #514936;border-radius:12px;padding:16px;text-align:center;margin-top:20px;background:#191814}.mb-giving-box p{margin:0}.mb-footer-links{margin:16px 10px 0}.mb-footer-giving{margin:12px 16px 0}.product-footer{display:block;padding:30px 20px 40px}.purchase-note{color:#cfc9bd;line-height:1.55}.fit-note a{color:#e6d5b6}
 </style>
 <link rel="stylesheet" href="../assets/hoodie-films.css">
 </head>
@@ -74,10 +78,13 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
 <main>
 <div class="wrap">
   <div class="hero">
-    <span class="eyebrow">Preorder &middot; First Release</span>
+    <span class="eyebrow">Coming Soon &middot; First Release</span>
     <h1>The Romans 8:39 Hoodie</h1>
     <p class="sub">A soft fleece pullover with a quiet front mark and a Romans 8:39 back message about being fully known and deeply loved. Shown in four colors.</p>
     <div class="verse">&ldquo;You are not forgotten. You are fully known. You are deeply loved.&rdquo; &middot; Romans 8:39</div>
+    <div class="release-price"><strong>$65</strong><span>All sizes XS–3XL</span></div>
+    <div class="release-cta"><button type="button" disabled>Shop hoodies — coming soon</button><p class="fine">First release is not yet available for purchase.</p></div>
+    <div class="mb-giving-box"><p class="mb-giving">10% of profit goes to Church Project - The Woodlands.</p></div>
     <p><a class="hoodie-films__cta" href="#hoodie-films">See the Hoodies in Motion</a></p>
   </div>
 
@@ -141,13 +148,39 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:12px;l
     </ul>
   </section>
 
+  <section id="size-guide" aria-labelledby="size-guide-title">
+    <h2 id="size-guide-title">Size Guide</h2>
+    <p class="hoodie-details-intro">Adult unisex sizing. Use your chest measurement, or compare the flat measurements with a hoodie you already love.</p>
+    <table class="fit-table"><caption>Measurements in inches</caption><thead><tr><th scope="col">Size</th><th scope="col">Body chest<br>(around)</th><th scope="col">Garment chest<br>(laid flat)</th><th scope="col">Body length<br>(garment)</th></tr></thead><tbody>
+<tr><th scope="row">XS</th><td>32–34</td><td>20</td><td>27</td></tr>
+<tr><th scope="row">S</th><td>35–37</td><td>21½</td><td>28</td></tr>
+<tr><th scope="row">M</th><td>38–40</td><td>23</td><td>29</td></tr>
+<tr><th scope="row">L</th><td>41–43</td><td>24½</td><td>30</td></tr>
+<tr><th scope="row">XL</th><td>44–46</td><td>26</td><td>31</td></tr>
+<tr><th scope="row">2XL</th><td>47–49</td><td>27½</td><td>32</td></tr>
+<tr><th scope="row">3XL</th><td>50–53</td><td>29½</td><td>32½</td></tr>
+    </tbody></table>
+    <p class="fit-note">Body chest is the circumference around your fullest chest. Garment chest is measured straight across, one inch below the armholes. Garment length is measured from the high shoulder point to the bottom hem. Measurements are based on the manufacturer’s size guide; individual garments may vary.</p>
+  </section>
+  <section id="care" aria-labelledby="care-title">
+    <h2 id="care-title">Care Guide</h2>
+    <ul class="hoodie-specs"><li>Wash cold, inside out, with like colors.</li><li>Use mild detergent; avoid bleach.</li><li>Hang dry or tumble dry low.</li><li>Do not iron directly over the artwork.</li></ul>
+  </section>
+  <section id="delivery" aria-labelledby="delivery-title">
+    <h2 id="delivery-title">Shipping &amp; Pickup</h2>
+    <p class="hoodie-details-intro">U.S. shipping will be available. Free local pickup is planned for the first release.</p>
+    <div class="mb-pickup"><p><strong>Free local pickup · Ale &amp; Ivy</strong></p><p>305 Sawdust Rd, Spring, TX 77380</p><p>Wait for your ready-for-pickup email, then bring your order number to the host stand.</p></div>
+    <p class="fit-note">Pickup estimates will be shown at checkout when finished inventory is available. Shipping prices and options will be displayed at checkout.</p>
+  </section>
   <section id="preorder">
     <h2>Preorders are closed</h2>
-    <p class="hint">Thank you to everyone who placed a preorder for the first release.</p>
+    <p class="purchase-note">Thank you to everyone who reserved a hoodie. We are completing quality testing and will contact you when your order is ready to purchase.</p>
+    <div class="release-cta"><button type="button" disabled>Shop hoodies — coming soon</button><p class="fine">No payments are being accepted yet.</p></div>
+    <p class="fit-note">Questions? <a href="mailto:hello@mercybuilt.com">hello@mercybuilt.com</a> · <a href="../#email">Get launch updates</a></p>
   </section>
 </div>
 </main>
-<footer>Mercy Built™ &middot; Not self-made. Mercy built. &middot; <a href="../">mercybuilt.com</a></footer>
+<footer class="product-footer"><span>Mercy Built™ &middot; Not self-made. Mercy built. &middot; <a href="../">mercybuilt.com</a></span><p class="mb-footer-giving">10% of profit goes to Church Project - The Woodlands.</p><nav class="mb-footer-links" aria-label="Mercy Built social and contact links"><a href="mailto:hello@mercybuilt.com">Contact</a><a href="https://www.instagram.com/mercybuilt/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/mercybuilt" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.tiktok.com/@mercybuilt" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@mercybuilt" target="_blank" rel="noopener noreferrer">YouTube</a><a href="/privacy/">Privacy Policy</a></nav></footer>
 
 <script src="config.js?v=cream-ink-v2"></script>
 <script>
